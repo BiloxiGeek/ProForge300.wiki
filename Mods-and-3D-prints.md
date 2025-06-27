@@ -1,7 +1,9 @@
 ## Some modifications I've done on my 300.
 ### Spool holders
 I bought the enclosure version but during the build I realized it would fit inside the enclosure I already have. (I think I might have been looking at the size info for the 4.2 when I was measuring things.) So instead of those parts of the structure going to waste I decided to hang some spool holders above the 300 to let the path that filament travels to just drop straight down mostly and so far I've not seen a need for any bowden tube.<br>
+<a href="https://github.com/user-attachments/assets/e3c70738-63eb-4c9b-92a6-bb071fe8aa56">
 <img src="https://github.com/user-attachments/assets/e3c70738-63eb-4c9b-92a6-bb071fe8aa56" alt="Spool holders" width="200">
+</a>
 
 ### SD Card Adapter
 Found this on amazon and it lets me have the Micro SD Card on the front of the system instead of being hard to get to in the RPi directly. It's got about 6 inches of flat cable on it.<br>
