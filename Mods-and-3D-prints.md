@@ -13,11 +13,11 @@ Found this on amazon and it lets me have the Micro SD Card on the front of the s
 
 ### Ethernet port
 I have a switch in my enclosure so I wanted to use that instead of wifi to the RPi. Ordered this from amazon.  Got a step drill bit and installed near the fan on the back of the base. Don't have to worry about wifi dropping out or interference.<br>
-<a href="https://github.com/user-attachments/assets/d2202e51-9ec4-4b1c-b547-e415ba4e9c13">
-<img src="https://github.com/user-attachments/assets/d2202e51-9ec4-4b1c-b547-e415ba4e9c13" alt="Ethernet port" width="200">
-</a>
 <a href="https://github.com/user-attachments/assets/dc477649-eb9b-4a1c-b21e-29e2e6bcac82">
 <img src="https://github.com/user-attachments/assets/dc477649-eb9b-4a1c-b21e-29e2e6bcac82" alt="View from underneath" width="200">
+</a>
+<a href="https://github.com/user-attachments/assets/d2202e51-9ec4-4b1c-b547-e415ba4e9c13">
+<img src="https://github.com/user-attachments/assets/d2202e51-9ec4-4b1c-b547-e415ba4e9c13" alt="Ethernet port" width="200">
 </a>
 
 ### Gantry Jig
