@@ -1,15 +1,4 @@
 ## Some modifications I've done on my 300.
-### Spool holders
-I bought the enclosure version but during the build I realized it would fit inside the enclosure I already have. (I think I might have been looking at the size info for the 4.2 when I was measuring things.) So instead of those parts of the structure going to waste I decided to hang some spool holders above the 300 to let the path that filament travels to just drop straight down mostly and so far I've not seen a need for any bowden tube.<br>
-<a href="https://github.com/user-attachments/assets/e3c70738-63eb-4c9b-92a6-bb071fe8aa56">
-<img width="200" src="https://github.com/user-attachments/assets/e3c70738-63eb-4c9b-92a6-bb071fe8aa56" alt="Spool holders">
-</a>
-
-### SD Card Adapter
-Found this on amazon and it lets me have the Micro SD Card on the front of the system instead of being hard to get to in the RPi directly. It's got about 6 inches of flat cable on it.<br>
-<a href="https://github.com/user-attachments/assets/6c7a1f9a-2c37-4e0c-a915-d54b413c4f52">
-<img src="https://github.com/user-attachments/assets/6c7a1f9a-2c37-4e0c-a915-d54b413c4f52" alt="Micro SD Card adapter" width="200">
-</a>
 
 ### Ethernet port
 I have a switch in my enclosure so I wanted to use that instead of wifi to the RPi. Ordered this from amazon.  Got a step drill bit and installed near the fan on the back of the base. Don't have to worry about wifi dropping out or interference.<br>
@@ -20,9 +9,19 @@ I have a switch in my enclosure so I wanted to use that instead of wifi to the R
 <img src="https://github.com/user-attachments/assets/d2202e51-9ec4-4b1c-b547-e415ba4e9c13" alt="Ethernet port" width="200">
 </a>
 
-### Gantry Jig
-Print two of these to have an accurate way of setting the alignment of the gantry to the frame. I used some velcro cable wraps that I keep handy. Zipties should work just as well.<br>
-(Pictures coming soon)
+### SD Card Adapter
+Found this on amazon and it lets me have the Micro SD Card on the front of the system instead of being hard to get to in the RPi directly. It's got about 6 inches of flat cable on it.<br>
+<a href="https://github.com/user-attachments/assets/6c7a1f9a-2c37-4e0c-a915-d54b413c4f52">
+<img src="https://github.com/user-attachments/assets/6c7a1f9a-2c37-4e0c-a915-d54b413c4f52" alt="Micro SD Card adapter" width="200">
+</a>
+
+### Spool holders
+I bought the enclosure version but during the build I realized it would fit inside the enclosure I already have. (I think I might have been looking at the size info for the 4.2 when I was measuring things.) So instead of those parts of the structure going to waste I decided to hang some spool holders above the 300 to let the path that filament travels to just drop straight down mostly and so far I've not seen a need for any bowden tube.<br>
+<a href="https://github.com/user-attachments/assets/e3c70738-63eb-4c9b-92a6-bb071fe8aa56">
+<img width="200" src="https://github.com/user-attachments/assets/e3c70738-63eb-4c9b-92a6-bb071fe8aa56" alt="Spool holders">
+</a>
+
+## 3D printed mods
 
 ### Alignment probe storage
 Small part to keep the probe stored anywhere on the 2020 extrusions that won't be in danger of a collision with gantry or toolhead movement.<br>
@@ -33,7 +32,6 @@ Small part to keep the probe stored anywhere on the 2020 extrusions that won't b
 <img src="https://github.com/user-attachments/assets/87050670-2b4b-485a-8248-c238b1b279ea" alt="In place" width="200">
 </a>
 
-
 ### Corner guides
 Attach on the bottom of the back corners so the lip is just slightly above the magnetic plate. These let you set down the build plate accurately aligned. I've not seen anything to make me think a toolhead could collide but I suppose if a print is extremely close to those corners there is some risk during the first few layers. Use at your own discretion.<br>
 <a href="https://github.com/user-attachments/assets/feaa95d4-637f-4479-863a-8da30255fc74">
@@ -43,8 +41,13 @@ Attach on the bottom of the back corners so the lip is just slightly above the m
 <img src="https://github.com/user-attachments/assets/cc9d7e09-45a9-4fbb-bbc6-1aa78a5a0fc1" alt="In place" width="200">
 </a>
 
+### Gantry Jig
+Print two of these to have an accurate way of setting the alignment of the gantry to the frame. I used some velcro cable wraps that I keep handy. Zipties should work just as well.<br>
+(Pictures coming soon)
+
+## Not really a mod
 ### Button holder
-For pressing the button on the toolhead board when putting it into DFU mode for flashing. Might have to stretch it a bit before printing if you have somewhat larger fingers.<br>
+For pressing the button on the toolhead board when putting it into DFU mode for flashing. Might have to stretch it a bit before printing if you have somewhat larger fingers. This was really useful, could quite easily hold the toolhead while pressing and holding the one button singlehandedly.<br>
 <a href="https://github.com/user-attachments/assets/a78f17b9-b7fc-40f1-b611-f3e539eeabb">
 <img src="https://github.com/user-attachments/assets/a78f17b9-b7fc-40f1-b611-f3e539eeabb9" alt="Button holder" width="200">
 </a>
