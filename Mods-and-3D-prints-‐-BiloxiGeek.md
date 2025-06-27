@@ -1,8 +1,8 @@
 ## Some modifications I've done on my 300.
 ### Spool holders
-I bought the enclosure version but during the build I realized it would fit inside the enclosure I already have. (I think I might have been looking at the size info for the 4.2 when I was measuring things.) So instead of those parts of the structure going to waste I decided to hang some spool holders above the 300 to let the path that filament travels to just drop straight down mostly and so far I've not seen a need for any bowden tube.
+I bought the enclosure version but during the build I realized it would fit inside the enclosure I already have. (I think I might have been looking at the size info for the 4.2 when I was measuring things.) So instead of those parts of the structure going to waste I decided to hang some spool holders above the 300 to let the path that filament travels to just drop straight down mostly and so far I've not seen a need for any bowden tube.<br>
 <a href="https://github.com/user-attachments/assets/e3c70738-63eb-4c9b-92a6-bb071fe8aa56">
-<img align="center" src="https://github.com/user-attachments/assets/e3c70738-63eb-4c9b-92a6-bb071fe8aa56" alt="Spool holders" width="200">
+<img width="200" src="https://github.com/user-attachments/assets/e3c70738-63eb-4c9b-92a6-bb071fe8aa56" alt="Spool holders">
 </a>
 
 ### SD Card Adapter
@@ -21,7 +21,7 @@ I have a switch in my enclosure so I wanted to use that instead of wifi to the R
 </a>
 
 ### Gantry Jig
-Print two of these to have an accurate way of setting the alignment of the gantry compared to the frame.<br>
+Print two of these to have an accurate way of setting the alignment of the gantry to the frame. I used some velcro cable wraps that I keep handy. Zipties should work just as well.<br>
 (Pictures coming soon)
 
 ### Alignment probe storage
