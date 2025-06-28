@@ -16,9 +16,15 @@ Found this on amazon and it lets me have the Micro SD Card on the front of the s
 </a>
 
 ### Spool holders
-I bought the enclosure version but during the build I realized it would fit inside the enclosure I already have. (I think I might have been looking at the size info for the 4.2 when I was measuring things.) So instead of those parts of the structure going to waste I decided to hang some spool holders above the 300 to let the path that filament travels to just drop straight down mostly and so far I've not seen a need for any bowden tube.<br>
+I bought the enclosure version but during the build I realized it would fit inside the enclosure I already have. (I think I might have been looking at the size info for the 4.2 when I was measuring things.) So instead of those parts of the structure going to waste I decided to hang some spool holders above the 300 to let the path that filament travels to just drop straight down mostly and so far I've not seen a need for any bowden tube. Had two arches set but hanging the spools was a bit tricky. Switched to a single arch and spread the spool holders out enough so there's a small amount of overlap but I don't think it's gonna cause any problems.<br>
 <a href="https://github.com/user-attachments/assets/e3c70738-63eb-4c9b-92a6-bb071fe8aa56">
 <img width="200" src="https://github.com/user-attachments/assets/e3c70738-63eb-4c9b-92a6-bb071fe8aa56" alt="Spool holders">
+</a>
+<a href="https://github.com/user-attachments/assets/93a26e25-5dc9-43ad-94cb-3f54087e5c07">
+<img src="https://github.com/user-attachments/assets/93a26e25-5dc9-43ad-94cb-3f54087e5c07" alt="Spool holders 2" width="200">
+</a>
+<a href="https://github.com/user-attachments/assets/bc97e0c9-c118-417e-b7f4-793f3e6bd450">
+<img src="https://github.com/user-attachments/assets/bc97e0c9-c118-417e-b7f4-793f3e6bd450" alt="Spool holders 3" width="200">
 </a>
 
 ## 3D printed mods
