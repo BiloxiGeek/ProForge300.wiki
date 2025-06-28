@@ -48,7 +48,7 @@ Attach on the bottom of the back corners so the lip is just slightly above the m
 </a>
 
 ### Gantry Jig
-Print two of these to have an accurate way of setting the alignment of the gantry to the frame. I used some zipties but velcro cable wraps would probably work just as well.<br>
+Print two of these to have an accurate way of setting the alignment of the gantry to the frame. I used some zipties but velcro cable wraps would probably work just as well. The stl on github should be rotated so it's on it's side or you'll have to print a lot of support.<br>
 <a href="https://github.com/user-attachments/assets/516820b0-fbac-4361-89b1-0a4def027fe8">
 <img src="https://github.com/user-attachments/assets/516820b0-fbac-4361-89b1-0a4def027fe8" alt="Gantry jig in place Left" width="200">
 </a>
