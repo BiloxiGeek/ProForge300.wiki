@@ -43,7 +43,16 @@ Attach on the bottom of the back corners so the lip is just slightly above the m
 
 ### Gantry Jig
 Print two of these to have an accurate way of setting the alignment of the gantry to the frame. I used some velcro cable wraps that I keep handy. Zipties should work just as well.<br>
-(Pictures coming soon)
+<a href="https://github.com/user-attachments/assets/516820b0-fbac-4361-89b1-0a4def027fe8">
+<img src="https://github.com/user-attachments/assets/516820b0-fbac-4361-89b1-0a4def027fe8" alt="Gantry jig in place Left" width="200">
+</a>
+<a href="https://github.com/user-attachments/assets/ef33422f-e435-4c26-aa1a-c60d6ab68e9e">
+<img src="https://github.com/user-attachments/assets/ef33422f-e435-4c26-aa1a-c60d6ab68e9e" alt="Gantry jig in place Right" width="200">
+</a>
+<a href="https://github.com/user-attachments/assets/66f07df6-c74c-4ddf-b1e8-0a1aac0e58ef">
+<img src="https://github.com/user-attachments/assets/66f07df6-c74c-4ddf-b1e8-0a1aac0e58ef" alt="Gantry Jig" width="200">
+</a>
+
 
 ## Not really a mod
 ### Button holder
