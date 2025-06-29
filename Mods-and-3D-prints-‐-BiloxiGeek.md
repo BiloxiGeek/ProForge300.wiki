@@ -16,21 +16,18 @@ Found this on amazon and it lets me have the Micro SD Card on the front of the s
 </a>
 
 ### Spool holders
-I bought the enclosure version but during the build I realized it would fit inside the enclosure I already have. (I think I might have been looking at the size info for the 4.2 when I was measuring things.) So instead of those parts of the structure going to waste I decided to hang some spool holders above the 300 to let the path that filament travels to just drop straight down mostly and so far I've not seen a need for any bowden tube. Had two arches set but hanging the spools was a bit tricky. Switched to a single arch and spread the spool holders out enough so there's a small amount of overlap but I don't think it's gonna cause any problems.<br>
-<a href="https://github.com/user-attachments/assets/e3c70738-63eb-4c9b-92a6-bb071fe8aa56">
-<img width="200" src="https://github.com/user-attachments/assets/e3c70738-63eb-4c9b-92a6-bb071fe8aa56" alt="Spool holders">
+I bought the enclosure version but during the build I realized it would fit inside the enclosure I already have. (I think I might have been looking at the size info for the 4.2 when I was measuring things.) So instead of those parts of the structure going to waste I decided to hang some spool holders above the 300 to let the path that filament travels to just drop straight down mostly and so far I've not seen a need for any bowden tube. Had two arches set but hanging the spools was a bit tricky. First setup ended up with some overlap between the spools but I don't think it was gonna cause a problem.  Found some extrusions that I had laying around and moved the middle spool up a bit higher and eliminated the overlap.<br>
+
+<a href="https://github.com/user-attachments/assets/3108873d-8525-41fb-bbe1-3c223cd5d670">
+<img src="https://github.com/user-attachments/assets/3108873d-8525-41fb-bbe1-3c223cd5d670" alt="Spool Holders 1" width="200">
 </a>
-<a href="https://github.com/user-attachments/assets/93a26e25-5dc9-43ad-94cb-3f54087e5c07">
-<img src="https://github.com/user-attachments/assets/93a26e25-5dc9-43ad-94cb-3f54087e5c07" alt="Spool holders 2" width="200">
+
+<a href="https://github.com/user-attachments/assets/3c80cf90-6525-476c-a73b-2ace282d2a12">
+<img src="https://github.com/user-attachments/assets/3c80cf90-6525-476c-a73b-2ace282d2a12" alt="Spool Holders 2" width="200">
 </a>
-<a href="https://github.com/user-attachments/assets/bc97e0c9-c118-417e-b7f4-793f3e6bd450">
-<img src="https://github.com/user-attachments/assets/bc97e0c9-c118-417e-b7f4-793f3e6bd450" alt="Spool holders 3" width="200">
-</a>
-<a href="https://github.com/user-attachments/assets/7924d712-84b8-4287-9778-ea7a3e059046">
-<img src="https://github.com/user-attachments/assets/7924d712-84b8-4287-9778-ea7a3e059046" alt="Spool holders 4" width="200">
-</a>
-<a href="https://github.com/user-attachments/assets/9145bdd9-0117-490e-bf0a-a1fff3dc9aca">
-<img src="https://github.com/user-attachments/assets/9145bdd9-0117-490e-bf0a-a1fff3dc9aca" alt="Spool holders 5" width="200">
+
+<a href="https://github.com/user-attachments/assets/90e13c0e-a4a0-4d03-902a-48fa1748e0de">
+<img src="https://github.com/user-attachments/assets/90e13c0e-a4a0-4d03-902a-48fa1748e0de" alt="Spool Holders 3" width="200">
 </a>
 
 ## 3D printed mods
