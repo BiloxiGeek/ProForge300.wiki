@@ -26,6 +26,12 @@ I bought the enclosure version but during the build I realized it would fit insi
 <a href="https://github.com/user-attachments/assets/bc97e0c9-c118-417e-b7f4-793f3e6bd450">
 <img src="https://github.com/user-attachments/assets/bc97e0c9-c118-417e-b7f4-793f3e6bd450" alt="Spool holders 3" width="200">
 </a>
+<a href="https://github.com/user-attachments/assets/7924d712-84b8-4287-9778-ea7a3e059046">
+<img src="https://github.com/user-attachments/assets/7924d712-84b8-4287-9778-ea7a3e059046" alt="Spool holders 4" width="200">
+</a>
+<a href="https://github.com/user-attachments/assets/9145bdd9-0117-490e-bf0a-a1fff3dc9aca">
+<img src="https://github.com/user-attachments/assets/9145bdd9-0117-490e-bf0a-a1fff3dc9aca" alt="Spool holders 5" width="200">
+</a>
 
 ## 3D printed mods
 
