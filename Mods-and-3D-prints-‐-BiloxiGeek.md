@@ -65,7 +65,7 @@ Print two of these to have an accurate way of setting the alignment of the gantr
 
 ## Not really a mod
 ### Button holder
-For pressing the button on the toolhead board when putting it into DFU mode for flashing. Might have to stretch it a bit before printing if you have somewhat larger fingers. This was really useful, could quite easily hold the toolhead while pressing and holding the one button singlehandedly.<br>
+For pressing the button on the toolhead board when putting it into DFU mode for flashing. Might have to stretch it a bit before printing if you have somewhat larger fingers. This was really useful at Stage 8, Step 33 of the buildguide. Could quite easily hold the Boot button and then press the Reset button to get it into DFU mode.<br>
 <a href="https://github.com/user-attachments/assets/a78f17b9-b7fc-40f1-b611-f3e539eeabb">
 <img src="https://github.com/user-attachments/assets/a78f17b9-b7fc-40f1-b611-f3e539eeabb9" alt="Button holder" width="200">
 </a>
